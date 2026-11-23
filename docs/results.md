@@ -43,6 +43,6 @@ Overall: **the check does not pass.** Criterion 1 failed. Weights and data were 
 Both attrited misses were written as scenarios the data cannot reveal. That was deliberate, and it is also why criterion 1 failed: with 7 attrited clients, two such cases put the ceiling at 5 of 7. The author wrote the threshold before the data and did not expect to land under it, so the failure stands.
 
 ## What this does and does not show
-- It shows the score orders the invented clients sensibly where the data carries a signal: four of the five attrited clients with weak activity, service or onboarding data sit in the bottom six.
+- It shows the score orders the invented clients sensibly where the data carries a signal: the five attrited clients whose stories involve weak activity, service or onboarding data (H-004, H-002, H-007, H-006, H-003) all sit in the bottom six.
 - It does not show the score would catch real attrition. The labels and the metrics were written by the same person, so agreement between them is partly built in.
 - The yellow band near renewal worked as intended: H-002, H-003, H-006, H-007 and R-017 all raised the "run churn-risk workflow" flag.
