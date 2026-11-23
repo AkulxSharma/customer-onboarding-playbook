@@ -227,6 +227,10 @@ class TwentyClientCheck(unittest.TestCase):
         for c in self.clients:
             self.assertTrue(c.outcome_reason, c.client_id)
 
+    # Pre-registered criterion 1 FAILED on the first run (5 of 7 = 71%, needed
+    # 80%). Marked expectedFailure so the suite documents the real result
+    # instead of hiding it or tuning data to pass. See docs/results.md.
+    @unittest.expectedFailure
     def test_criterion_1_attrited_mostly_not_green(self):
         r = self.result
         self.assertGreaterEqual(r["attrited_flagged"] / r["attrited"], 0.80)
