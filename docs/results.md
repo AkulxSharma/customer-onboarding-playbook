@@ -5,11 +5,11 @@ Run once, after the weights and the data were both committed and before any chan
 ## Numbers
 | Measure | Result | Pre-registered threshold | Pass |
 |---|---|---|---|
-| Attrited clients scored red or yellow | 5 of 7 (71%) | at least 80% | **No** |
+| Attrited clients scored red or yellow | 5 of 7 (71%) | at least 80% | No |
 | Retained clients scored green | 12 of 13 (92%) | at least 70% | Yes |
 | Mean score, retained minus attrited | 84.4 minus 61.0 = 23.4 points | at least 15 | Yes |
 
-Overall: **the check does not pass.** Criterion 1 failed. Weights and data were not changed afterward.
+Overall: the check does not pass. Criterion 1 failed. Weights and data were not changed afterward.
 
 ## Ranked output (lowest score first)
 | Rank | Client | Score | Band | Outcome |
@@ -36,9 +36,9 @@ Overall: **the check does not pass.** Criterion 1 failed. Weights and data were 
 | 20 | R-008 | 98.7 | green | retained |
 
 ## Every miss
-- **H-001 (score 98.0, green, attrited).** Acquired by a larger company that banks elsewhere. Nothing in the account data shows an acquisition coming. The score cannot see this, and I do not think a client-level score should be expected to.
-- **H-005 (score 88.0, green, attrited).** The business closed for reasons unrelated to the bank. Same kind of miss.
-- **R-017 (score 53.3, yellow, retained).** Looks disengaged on paper (4 logins, falling volume, KYC overdue, onboarding behind) but stayed out of loyalty to a local relationship manager. A false alarm.
+- H-001 (score 98.0, green, attrited). Acquired by a larger company that banks elsewhere. Nothing in the account data shows an acquisition coming. The score cannot see this, and I do not think a client-level score should be expected to.
+- H-005 (score 88.0, green, attrited). The business closed for reasons unrelated to the bank. Same kind of miss.
+- R-017 (score 53.3, yellow, retained). Looks disengaged on paper (4 logins, falling volume, KYC overdue, onboarding behind) but stayed out of loyalty to a local relationship manager. A false alarm.
 
 Both attrited misses were written as scenarios the data cannot reveal. That was deliberate, and it is also why criterion 1 failed: with 7 attrited clients, two such cases put the ceiling at 5 of 7. The author wrote the threshold before the data and did not expect to land under it, so the failure stands.
 

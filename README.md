@@ -3,9 +3,9 @@
 A small, self-contained set of tools and documents for the first year of a commercial banking relationship: an onboarding checklist, a client health score, a quarterly review template and a churn-risk workflow. The bank, "Harborline Bank", and every client in it are invented.
 
 ## Read this first: what the data is and what the test shows
-- **All 20 clients in `data/accounts.csv` are synthetic.** I made them up, and I also made up each client's outcome (stayed or left) and the reason. No real client, employer or person is involved.
-- **The 20-client check is a sanity test of the scoring logic.** It does not show that the score predicts real attrition. The labels and the metrics were written by the same person, so some agreement between them is built in.
-- **The check did not pass.** I set three pass criteria before writing any data. Two passed and one failed. The full result, with every miss, is in `docs/results.md`.
+- All 20 clients in `data/accounts.csv` are synthetic. I made them up, and I also made up each client's outcome (stayed or left) and the reason. No real client, employer or person is involved.
+- The 20-client check is a sanity test of the scoring logic. It does not show that the score predicts real attrition. The labels and the metrics were written by the same person, so some agreement between them is built in.
+- The check did not pass. I set three pass criteria before writing any data. Two passed and one failed. The full result, with every miss, is in `docs/results.md`.
 - No claim is made here about hours saved, retention or revenue. There is no real baseline to measure against.
 
 ## What is in the repository
@@ -63,8 +63,8 @@ Result on the 20 clients (7 left, 13 stayed):
 | Average score of stayers at least 15 points above leavers | 84.4 against 61.0, a gap of 23.4 | Yes |
 
 Three clients were scored "wrong":
-- **H-001** left after being acquired and **H-005** left because the business closed. Both scored green. The data holds nothing that would warn of either event, and I wrote them that way on purpose to include cases no score can catch. They are the reason criterion 1 failed.
-- **R-017** looks disengaged but stayed out of loyalty to a local relationship manager. It scored yellow, a false alarm.
+- H-001 left after being acquired and H-005 left because the business closed. Both scored green. The data holds nothing that would warn of either event, and I wrote them that way on purpose to include cases no score can catch. They are the reason criterion 1 failed.
+- R-017 looks disengaged but stayed out of loyalty to a local relationship manager. It scored yellow, a false alarm.
 
 I did not change a weight or a data row afterward. If a weight is changed later, the old value, the new value, the reason and the before and after results should be recorded here.
 

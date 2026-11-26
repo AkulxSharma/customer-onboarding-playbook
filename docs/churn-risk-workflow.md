@@ -32,8 +32,8 @@ Day 0 is the day the trigger is noticed.
 
 ## Recording the outcome
 Close the churn-risk note within five business days of the outcome, with one of three codes:
-- **Saved:** the client stayed after the workflow. Record what changed, any concession made and its cost, and the new review date.
-- **Lost:** the client left. Record the date, the stated reason, the destination bank if known, and whether the bank could have acted earlier (for example, how many days passed between the first warning sign and the first contact).
-- **Not at risk:** the trigger was a false alarm. Record why, so the pattern can be considered when the score is reviewed.
+- Saved: the client stayed after the workflow. Record what changed, any concession made and its cost, and the new review date.
+- Lost: the client left. Record the date, the stated reason, the destination bank if known, and whether the bank could have acted earlier (for example, how many days passed between the first warning sign and the first contact).
+- Not at risk: the trigger was a false alarm. Record why, so the pattern can be considered when the score is reviewed.
 
 Each month the TL totals the codes. Saves and losses are counted from the notes, and the score's weights are reviewed against them only with a written reason, never adjusted quietly to make recent results look better.
