@@ -50,9 +50,9 @@ The brief for this project suggested SaaS-style columns (seats, logins, late inv
 ## How the check was run, and the result
 The order of commits is the evidence that I did not tune the weights to the data:
 
-1. `35a70c9` `health.py` with the weights, then `8a4495f` `docs/test-plan.md` with the pass criteria, then `a4fa192` the unit tests. No data existed yet.
-2. `4cb8a6c` `data/accounts.csv`. Each outcome label was written from a stated reason, not from the computed score.
-3. `3d6f706` `docs/results.md`, the raw result. Nothing in `health.py` changed between step 1 and step 3.
+1. `56cfb02` `health.py` with the weights, then `3c1d0ec` `docs/test-plan.md` with the pass criteria, then `430804e` the unit tests. No data existed yet.
+2. `e90cffe` `data/accounts.csv`. Each outcome label was written from a stated reason, not from the computed score.
+3. `3b37533` `docs/results.md`, the raw result. Nothing in `health.py` changed between step 1 and step 3.
 
 Result on the 20 clients (7 left, 13 stayed):
 
@@ -75,4 +75,4 @@ I did not change a weight or a data row afterward. If a weight is changed later,
 - This is a teaching and portfolio project. It is not a bank product, it makes no claim of regulatory accuracy, and the KYC and complaint steps are simplified.
 
 ## Status
-Local only. Not published and not pushed to any remote.
+Published on GitHub. The code and documents are final as described above; the 20-client check result is unchanged.
